@@ -1,0 +1,769 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+html, body{
+    /* overflow: hidden; */
+    height: max-content;
+}
+body{
+    width: 1513.8px;
+    height: auto;
+   
+}
+.main{
+    width: 1513.8px;
+    height: 503.2px;
+    background-image: url(main.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+
+}
+.heddr{
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    position: fixed;
+    transition: 1s;
+    z-index: 9999;
+}
+body:hover .heddr{
+    background-color: pink;
+}
+.crumbles{
+    font-size: 40px;
+    font-weight: bolder;
+    text-align: center;
+    padding-top: px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.menu{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background-color: transparent;
+    border-radius: 50%;
+}
+.heddr span b{
+    font-size: 20px;
+    position: absolute;
+    top: 15px;
+    left: 50px;
+    text-transform: uppercase;
+}
+.order{
+    position: absolute;
+    right:40px;
+    top: 10px;
+    width: 150px;
+    height: 50px;
+    background-color: black;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    
+}
+.order p{
+    padding-top: 15px;
+}
+.order1{
+    position: absolute;
+    left: 710px;
+    top: 380px;
+    width: 150px;
+    height: 50px;
+    background-color: black;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    
+}
+.order1 p{
+    padding-top: 15px;
+}
+.contant{
+    width: 1000px;
+    height: 122px;
+    position: absolute;
+    left: 450px;
+    top: 150px;
+    background-color: transparent;
+}
+.cla{
+     font-size: 80px;
+    font-weight: bold;
+}
+.contant b{
+    font-size: 28px;
+    font-weight: lighter;
+    text-transform: capitalize;
+    margin-left: -150px;
+}
+.flex{
+    width: 1440px;
+    height: 7236px;
+    /* background-color: red; */
+    margin: 100px auto;
+}
+.flexcon{
+    width: 1380px;
+    height: 208px;
+    /* background-color: blanchedalmond; */
+    margin: auto;
+
+}
+.date{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: lighter;
+}
+.flexcon b{
+   
+    font-size: 80px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+.flexcon p{
+font-size: 18px;
+font-weight: lighter;
+padding-top: 10px;
+}
+.cooki{
+    width: 1380px;
+    height: 600px;
+    /* background-color: red; */
+    margin-top: 30px;
+    position: relative;
+}
+.cookitext{
+    width: 1380px;
+    height:374px ;
+    /* background-color: red; */
+    position: absolute;
+    right: 0px;
+    top: 170px;
+    transition: 600ms;
+    border-radius: 30px;
+}
+
+.tyu{
+   position: absolute;
+    top: -150px;
+    /* z-index: 100000; */
+}
+.week{
+    width: 130px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 700px;
+    margin-top: 30px;
+}
+.cookitext b{
+    font-size: 80px;
+    font-weight: bold;
+    padding-left: 700px;}
+    
+   
+.cookitext:hover{
+    background-color: #d09d50;
+}
+.cookitext0:hover{
+    background-color: #673d28;
+}
+.ui{
+    padding-left: 700px;
+    font-size: 16px;
+    font-weight: lighter;
+    padding-top: 10px;
+}
+.buttn{
+    position: absolute;
+    left: 700px;
+    top: 250px;
+    transition: 700ms;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+     width: 120px;
+    height: 50px;
+    border-radius: 30px;
+   
+}
+.buttn1{
+    position: absolute;
+    left: 870px;
+    top: 250px;
+    width: 120px;
+    height: 50px;
+    border-radius: 30px;
+    transition: 700ms;
+     text-align: center;
+border-radius: 30px;
+    /* color: white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+ .cookitext:hover .buttn{
+    width: 150px;
+    height: 50px;
+    background-color: black;
+    color: white;
+  
+}
+
+.cookitext:hover .buttn1{
+    width: 150px;
+    height: 50px;
+    background-color: black;
+      color: #d09d50;
+   
+   
+}
+.png2{
+    width: 200px;
+    height: 100px;
+    z-index: 999;
+}
+.cookitext1{
+    width: 1380px;
+    height: 412px;
+    /* background-color: rgb(0, 0, 0); */
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 20px;
+    position: relative;
+    transition: 0.7s;
+    
+}
+.cookitext1:hover{
+    background-color: #d98230;
+}
+.png3{
+    margin-top: -40px;
+}
+.textred{
+    width: 656px;
+    height: 312px;
+    /* background-color: red; */
+    left: 20px;
+    top: 20px;
+    position: absolute;
+}
+.textred1{
+    width: 600px;
+    height: 600px;
+    position: absolute;
+    right: 0px;
+    top: -50px;
+
+    /* background-color: red; */
+}
+.month{
+    width: 120px;
+    height: 25px;
+    background-color: pink;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.cookitext1 b{
+    font-size: 80px;
+    font-weight: bold;
+}
+.bn{
+    font-size: 17px;
+    padding-top: 15px;
+
+}
+.port{
+    position: absolute;
+    top: 300px;
+    left: px;
+    transition: 0.7s;
+    font-size: 18px;
+     width: 105px;
+     height: 50px;
+     border-radius: 30px;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+     font-weight: bold;
+}
+.port1{
+    position: absolute;
+    top: 300px;
+    left: 200px;
+     transition: 0.7s;
+     font-size: 18px;
+     width: 105px;
+     height: 50px;
+     border-radius: 30px;
+      display: flex;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+.cookitext1:hover .port{
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: 2px solid black;
+     font-weight: bold;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+.cookitext1:hover .port1{
+    width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    color: #d98230;
+    
+    
+}
+.pos{
+    z-index: 999;
+    position: absolute;
+    right: 290px;
+}
+.cookki2{
+    width: 1280;
+    height: 400px;
+    /* background-color: red; */
+    border-radius: 20px;
+    margin-top: 200px;
+    position: relative;
+    transition: 0.7s;
+}
+.cookki2:hover{
+    background-color: #850606;
+    color: white;
+}
+.avif9{
+    margin-top: -80px;
+}
+.img4{
+    width: 600px;
+    height: 600px;
+}
+.cokkitext{
+    width: 656px;
+    height: 332px;
+    /* background-color: black; */
+    position: absolute;
+    top: 0px;
+    right: 70px;
+}
+.cookki2 b{
+    font-size: 75px;
+    font-weight: bold;
+}
+.cookki2 p{
+    font-size: 17px;
+}
+.sub{
+   position: absolute;
+    left: px;
+    top: 300px;
+    transition: 700ms;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+     width: 120px;
+    height: 50px;
+    border-radius: 30px;
+}
+.sub1{
+    width: 120px;
+    height: 50px;
+    /* border: 2px ; */
+    border-radius:30px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 300px;
+    font-weight: bold;
+    left: 200px;
+    transition: 0.4s;
+}
+.cookki2:hover .sub{
+    width: 150px;
+    height: 50px;
+    
+    border: 2px solid white;
+  
+}
+.cookki2:hover .sub1{
+    width: 150px;
+    border: 2px solid white;
+    background-color: white;
+    color: #850606;
+    
+}
+.cookitext2{
+    width: 1380px;
+    height: 412px;
+    /* background-color: rgb(0, 0, 0); */
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 20px;
+    position: relative;
+    transition: 0.7s;
+    
+}
+.cookitext2:hover{
+    background-color: #743f28;
+    color: white;
+}
+.cookitext2 b{
+    font-size: 80px;
+}
+.asdf{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 300px;
+    border-radius: 30px;
+    transition: .7s;
+    font-weight: bold;
+}
+.cookitext2:hover .asdf{
+    width: 150px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    
+    border: 2px solid white;
+}
+.asd{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 300px;
+    left: 200px;
+    border-radius: 30px;
+    transition: .7s;
+    font-weight: bold;
+}
+.cookitext2:hover .asd{
+    width: 150px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: #673d28;
+    border: 2px solid white;
+}
+.roja{
+    width: 200px;
+    height: 50px;
+    background-color: pink;
+    font-size: 24px;
+    border-radius: 10px;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+.fgh{
+    font-size: 90px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.hjk{
+    font-size: 17px;
+    padding-top: 10px;
+}
+.cookitext3{
+    width: 1380px;
+    height:420px ;
+    /* background-color: red; */
+    position: absolute;
+    right: 0px;
+    top: 170px;
+    transition: 600ms;
+    border-radius: 20px;
+}
+.cookitext3:hover{
+    background-color: #673d28;
+}
+
+
+.io{
+    width: 656px;
+    height:440px;
+    /* background-color: red; */
+    position: absolute;
+    right: 40px;
+}
+
+.io p{
+    font-size: 80px;
+    font-weight: bold;
+}
+.io span{
+    font-size: 17px;
+    padding-top: 10px;
+    display: block;
+}
+.buttn2{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    border-radius: 30px ;
+    position: absolute;
+    top: 340px;
+    font-weight: bold;
+    transition: 700ms;
+}
+.buttn3{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    border-radius: 30px ;
+    position: absolute;
+    top: 340px;
+    left: 200px;
+    transition: 700ms;
+    font-weight: bold;
+}
+.cookitext3:hover .buttn2{
+    width: 150px;
+    height: 50px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+
+}
+.cookitext3:hover .buttn3{
+    width: 150px;
+    height: 50px;
+    border: 2px solid white;
+    display: flex;
+    align-items: center;
+    color: #673d28;
+    background-color: white;
+
+}
+.redbul{
+    width: 1380px;
+    height: 374px;
+    /* background-color: red; */
+    margin-top: 150px;
+    border-radius: 30px;
+    transition: 0.7s;
+}
+.redbul:hover{
+    background-color: pink;
+}
+.max{
+    width: 1256px;
+    height: 274px;
+    /* background-color: black; */
+    position: relative;
+    margin:50px auto;
+}
+.maxtext{
+    width: 656px;
+    height: 274px;
+    /* background-color: violet; */
+
+}
+.maximg{
+    width: 600px;
+    height: 600px;
+    /* background-color: blue; */
+    position: absolute;
+    top: -80px;
+    right: 35px;
+}
+.maxtext b{
+    font-size: 80px;
+    font-weight:bold ;
+}
+.maxtext p{
+    padding-top: 10px;
+}
+.vett{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    position: absolute;
+    top: 200px;
+    font-weight: bold;
+    transition: 0.7s;
+}
+.vettel{
+    width: 105px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    position: absolute;
+    top: 200px;
+    font-weight: bold;
+    left: 200px;
+    transition: 0.7s;
+}
+.redbul:hover .vett{
+    width: 150px;
+    height: 50px;
+    border: 2px solid black;
+}
+
+.redbul:hover .vettel{
+    width: 150px;
+    height: 50px;
+    border: 2px solid black;
+    background-color: black;
+    color: pink;
+}
+.had{
+    width: 1380px;
+    height: 624px;
+    /* background-color: red; */
+    margin-top: 300px;
+}
+.mac{
+    height: 464px;
+    width: 1380px;
+    margin-top: 150px;
+    border-radius: 20px;
+    transition: 0.7s;
+    position: relative;
+}
+.mac:hover{
+    background-color: #573c31;
+    color: white;
+}
+.macimg{
+    width: 600px;
+    height: 700px;
+    position: absolute;
+    top: -110px;
+}
+.mactext{
+    width: 656px;
+    height:464px ;
+    /* background-color: red; */
+    right: 35px;
+    position: absolute;
+}
+.oreo{
+    position: absolute;
+    width: 360px;
+    height: 180px;
+    z-index: 99;
+    left: 300px;
+}
+.mactext b{
+    font-size: 65px;
+    font-weight: bolder;
+}
+.mactext span{
+    font-size: 50px;
+    display: block;
+    font-weight: 200;
+
+}
+.mactext p{
+    padding-top: 10px;
+    font-size: 17px;
+}
+.aston{
+    width: 105px;
+    height: 50px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 320px;
+    font-weight: bold;
+    transition: 0.7s;
+}
+.aston1{
+    width: 105px;
+    height: 50px;
+    border-radius: 30px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 320px;
+    left: 200px;
+    font-weight: bold;
+    transition: 0.7s;
+}
+.mac:hover .aston{
+    width: 150px;
+    height: 50px;
+    align-items: center;
+    border: 2px solid white;
+}
+.mac:hover .aston1{
+    width: 150px;
+    height: 50px;
+    align-items: center;
+    background-color: white;
+    color: #573c31;
+}
+.last{
+    width: 1520px;
+    height: 400px;
+    background-color: pink;
+    position: relative;
+    left: -40px;
+}
+.last b{
+    font-size: 140px;
+    font-weight: bolder;
+    padding-left: 500px;
+}
+.last p{
+    padding-left: 500px;
+}
+.last span{
+    padding-left: 400px;
+}
